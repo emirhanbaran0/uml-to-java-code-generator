@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<model name="VehicleSystem">
+
+    <class name="Vehicle">
+
+        <attribute name="speed"
+                   type="Real"
+                   visibility="protected"/>
+
+        <attribute name="brand"
+                   type="String"
+                   visibility="protected"/>
+
+    </class>
+
+    <class name="Car" extends="Vehicle">
+
+        <attribute name="numberOfDoors"
+                   type="Integer"
+                   visibility="private"/>
+
+        <attribute name="automatic"
+                   type="Boolean"
+                   visibility="private"/>
+
+    </class>
+
+    <class name="ElectricCar" extends="Vehicle">
+
+        <attribute name="batteryCapacity"
+                   type="Real"
+                   visibility="private"/>
+
+        <attribute name="range"
+                   type="Integer"
+                   visibility="private"/>
+
+    </class>
+
+</model>
