@@ -108,4 +108,4 @@ The generator produces class declarations and fields. It does not currently gene
 
 ## Tests
 
-The Maven configuration includes JUnit Jupiter. However, the existing `UmlToJavaGeneratorApplicationTests` imports Spring Boot test classes while the POM has no Spring Boot dependencies. The test suite needs to be updated before `mvn test` can succeed. The `compile` command above compiles production sources only.
+The Maven configuration includes JUnit Jupiter. The test suite needs to be updated before `mvn test` can succeed. The `compile` command above compiles production sources only.
