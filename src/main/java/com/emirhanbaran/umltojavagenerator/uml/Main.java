@@ -7,6 +7,7 @@ import com.emirhanbaran.umltojavagenerator.uml.model.UmlModel;
 import com.emirhanbaran.umltojavagenerator.uml.parser.UmlModelParser;
 import com.emirhanbaran.umltojavagenerator.uml.service.GenerationService;
 import com.emirhanbaran.umltojavagenerator.uml.validation.AttributeTypeRule;
+import com.emirhanbaran.umltojavagenerator.uml.validation.CircularInheritanceRule;
 import com.emirhanbaran.umltojavagenerator.uml.validation.ValidationEngine;
 
 import java.io.InputStream;
@@ -23,7 +24,7 @@ public class Main {
 
         ValidationEngine validator =
                 new ValidationEngine(
-                        List.of(new AttributeTypeRule())
+                        List.of(new AttributeTypeRule(), new CircularInheritanceRule())
                 );
 
         CodeGenerator generator =
